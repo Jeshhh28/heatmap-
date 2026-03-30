@@ -1,0 +1,63 @@
+# macOS Operating System
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Python (FastAPI/Backend)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+.venv/
+.env
+
+# Media, Uploads, and AI Model weights
+# (Prevent pushing large video/image files and cached outputs mapping to backend storage)
+backend/uploads/
+backend/frames/
+backend/results/
+backend/history/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.pt
+*.onnx
+
+# Frontend / Node (if package.json gets added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+dist-ssr/
+*.local
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
